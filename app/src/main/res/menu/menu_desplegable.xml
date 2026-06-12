@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/encuestas"
+            android:icon="@drawable/ic_launcher_background"
+            android:title="Encuestas" />
+
+        <item
+            android:id="@+id/anunciar"
+            android:icon="@drawable/ic_launcher_background"
+            android:title="Anunciar Obra" />
+
+    </group>
+
+</menu>
